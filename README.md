@@ -3,6 +3,9 @@
 > IA + IoT descobrindo o melhor contexto de aprendizado para cada pessoa
 
 ---
+## Vídeo Demonstrativo do projeto
+
+- [Vídeo](https://www.youtube.com/watch?v=CSsI0evUToA)
 
 ## 1. O que é o projeto?
 
